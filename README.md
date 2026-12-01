@@ -6,6 +6,7 @@ I work on AI in medicine and medical-image analysis, with a focus on reconstruct
 
 | Project | What you will find |
 | --- | --- |
+| [Multimodal Surgical Evidence Workbench for Action Retrieval and Temporal Localisation](https://github.com/MohamedMostafa23/multimodal-surgical-evidence-workbench) | An ongoing research project with a working synthetic surgical review demo, timestamped search, evidence-linked results, and interactive playback. Planned work includes SigLIP2 text/image retrieval and a controlled temporal-transformer study. |
 | [MRI sequence synthesis and glioma segmentation](https://github.com/MohamedMostafa23/MRI_SEQ_SYNTH) | A published team project on synthesizing missing FLAIR and using it in downstream segmentation. [Paper](https://doi.org/10.1016/j.aej.2024.05.008). |
 | [AI in Medicine I & II](https://github.com/MohamedMostafa23/Artificial-Intelligence-in-Medicine) | TUM notebooks and reports on medical image analysis, privacy, explainability, generative models, and clinical text. |
 | [Medical image computing](https://github.com/MohamedMostafa23/Computer-Aided-Medical-Procedure) | TUM exercises in multimodal registration, OCT visualization, endoscopy segmentation, and classical processing. |
